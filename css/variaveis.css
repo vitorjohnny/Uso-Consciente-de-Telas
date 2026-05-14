@@ -1,0 +1,9 @@
+:root {
+    --cor-primaria: #001C22;
+    --cor-secundaria:#9CCEDF;
+    --cor-fundo: #CEECF2;
+    --cor-fundo-esc: #365359;
+    --cor-destaque: #4B9EBF;
+    --font-padrao: "Open Sans", sans-serif;
+    --largura-container: 90%;
+}
